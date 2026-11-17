@@ -7,7 +7,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117)](https://linkedin.com/in/preetham-bharadwaj-br)
-[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat-square&logo=leetcode&logoColor=white&labelColor=0D1117)](https://www.leetcode.com/preetham_bharadwaj)
+[![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat-square&logo=leetcode&logoColor=white&labelColor=0D1117)](https://leetcode.com/u/Hicuppp04/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white&labelColor=0D1117)](https://instagram.com/preetham_bharadwaj4)
 
 </div>
