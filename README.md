@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/preetham-bharadwaj-br-036077334)
 [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?style=flat-square&logo=leetcode&logoColor=white&labelColor=0D1117)](https://leetcode.com/u/Hicuppp04/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white&labelColor=0D1117)](https://instagram.com/preetham_bharadwaj4)
 <img src="https://komarev.com/ghpvc/?username=Preetham-Bharadwaj&label=Profile+Views&color=00C9FF&style=flat-square" alt="Profile Views"/>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPreetham-Bharadwaj&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=00C9FF&labelColor=0D1117" alt="Public Repositories"/>
 
